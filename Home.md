@@ -10,6 +10,8 @@ ene bol api aaar zurag hadgalah function
         doc.save()
 
 ene bol base 64 zurag oruulah
+
+
     @frappe.whitelist(allow_guest=True)
     def upload_dan_image():
         ret = None
